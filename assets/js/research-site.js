@@ -37,7 +37,9 @@
           }
         });
       },
-      { threshold: 0.12 }
+      // Fire as soon as the top edge enters the viewport, so tall sections
+      // (e.g. the résumé on a phone) never wait on a visibility ratio.
+      { threshold: 0, rootMargin: "0px 0px -8% 0px" }
     );
 
     revealItems.forEach((item) => observer.observe(item));

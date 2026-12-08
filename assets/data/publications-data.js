@@ -1,4 +1,8 @@
 window.RESEARCH_PUBLICATIONS = [
+  { year: 2026, title: "Hidden Cost of Re-Engagement: Workload in Dynamic Multi-Operator Supervision of Autonomous Systems", url: "https://doi.org/10.1177/10711813261475191" },
+  { year: 2026, title: "Human Factors Extended Reality Showcase 2026", url: "https://doi.org/10.1177/10711813261498754" },
+  { year: 2026, title: "Mobility Interaction Sim: A Scalable Experimental Research Platform for Mobility Research", url: "https://doi.org/10.1177/10711813261485186" },
+  { year: 2026, title: "The Good Place: How to Promote Prosocial Behavior Among Micromobility Users via Ride Feedback?", url: "https://doi.org/10.1177/10711813261475204" },
   { year: 2026, title: "Human-as-a-Sensor: Inferring Individual Engagement from Teammates Alone via Latent Group State Modeling" },
   { year: 2026, title: "Speaker Diarization in Static and Egocentric Videos via Speech-Face Alignment" },
   { year: 2026, title: "From Process Loss to Assembly Bonus: Human-Grounded Diagnosis of Multi-Agent LLM Collaboration" },
@@ -32,6 +36,7 @@ window.RESEARCH_PUBLICATIONS = [
   { year: 2024, title: "Prosocial Acts Towards AI Shaped by Reciprocation and Awareness" },
   { year: 2024, title: "Prosociality Matters: How Does Prosocial Behavior in Interdependent Situations Influence the Well-Being and Cognition of Road Users?" },
   { year: 2024, title: "Should I Help a Delivery Robot? Cultivating Prosocial Norms through Observations" },
+  { year: 2024, title: "The Impact of Pedestrian Interactions at Intersections on the Three Levels of Drivers' Situation Awareness", url: "https://www.sciencedirect.com/science/article/pii/S1369847824002304" },
   { year: 2024, title: "What's Beyond Safety? Workshop on Promoting Well-Being for Mobility Users in Future Hybrid Societies" },
 
   { year: 2023, title: "Does Prior Experience Influence Trust in Novel Automation Systems? A Study on Two Mobility Platforms" },
